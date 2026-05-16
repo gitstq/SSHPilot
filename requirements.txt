@@ -1,0 +1,10 @@
+# SSHPilot - Zero Dependencies
+# All functionality uses Python standard library only
+
+# Optional: For enhanced TUI on Windows
+windows-curses; platform_system == "Windows"
+
+# Development dependencies (not required for installation)
+# pytest>=7.0.0
+# black>=23.0.0
+# mypy>=1.0.0
